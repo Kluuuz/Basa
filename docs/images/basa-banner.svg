@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-labelledby="title">
+  <title id="title">BASA — An offline PDF library for Android</title>
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="280" rx="24"/></clipPath>
+    <linearGradient id="sky"><stop stop-color="#463A5D" offset=".35"/><stop stop-color="#66547C" offset="1"/></linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="280" fill="url(#sky)"/>
+    <circle cx="768" cy="182" r="155" fill="none" stroke="#AA87AF" opacity=".6"/>
+    <circle cx="768" cy="182" r="140" fill="none" stroke="#AA87AF" opacity=".35"/>
+    <path fill="#F5E2AB" d="M791 55a39 39 0 1 0 32 54 45 45 0 0 1-32-54"/>
+    <path fill="#AA87AF" opacity=".55" d="M420 280Q535 214 616 141T810 180Q903 89 1000 106V280"/>
+    <path fill="#463A5D" d="M425 280Q590 134 704 190T920 172L1000 124V280"/>
+    <path fill="#AA87AF" d="M601 149Q688 140 768 178Q849 140 935 149L951 226Q863 214 768 251Q673 214 585 226Z"/>
+    <path fill="#F5E2AB" d="M618 120Q710 124 768 173Q826 124 918 120L938 207Q851 199 768 240Q685 199 598 207Z"/>
+    <g fill="none" stroke="#66547C" stroke-width="2" opacity=".7">
+      <path d="M768 173V239M633 145Q694 148 743 179M629 160Q691 163 743 193M625 175Q688 178 743 207"/>
+      <path d="M903 145Q842 148 793 179M907 160Q845 163 793 193M911 175Q848 178 793 207"/>
+    </g>
+    <path fill="#66547C" d="M861 129L886 124 900 220 886 210 875 225Z"/>
+    <text x="63" y="151" font-family="Georgia,serif" font-size="108" letter-spacing="13" fill="#F5E2AB">BASA</text>
+    <text x="69" y="207" font-family="Arial,sans-serif" font-size="27" fill="#FFF9ED">An offline PDF library for Android</text>
+  </g>
+</svg>

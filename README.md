@@ -1,66 +1,77 @@
-# BASA
+<h1 align="center">
+  <img src="docs/images/basa-banner.svg" width="100%" alt="BASA — An offline PDF library for Android">
+</h1>
 
-**An offline PDF reader and personal library for Android.**
+<p align="center">
+  <a href="#what-is-basa">Overview</a> ·
+  <a href="#planned-features">Features</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#roadmap">Roadmap</a>
+</p>
 
 ## What is BASA?
 
-BASA is designed for people who read downloaded novels, letters, and notes on their phones. It brings your reading position, favorite pages, and categories together so you can organize books without rearranging folders.
+BASA is a Flutter project for readers who keep novels, letters, and notes as PDFs on their Android phones. The goal is simple. Pick up exactly where you stopped, revisit favorite pages, and organize your library without rearranging folders.
 
-Imagine stopping halfway down page 150, then revisiting a favorite scene on page 42. Close the preview and BASA will take you back to the same spot on page 150, at the same zoom. Choose **Continue from here** to make page 42 your new reading position.
+> **Project status** — Planning and UI design are complete. The current build runs the Flutter counter demo. The screens below show the approved design for the first release.
 
-> **Project status** — Planning and UI design are complete. The repository currently contains a Flutter counter demo. The reader and library features below are planned for the first release.
+![BASA design concepts showing Continue Reading on Home, a three-column Library and the full-screen PDF reader](docs/images/basa-preview.svg)
+
+<p align="center"><sub>Home · Library · Reader &nbsp; — &nbsp; Design previews with sample books</sub></p>
 
 ## Planned features
 
-### Build your library
+### A bookmark that keeps your place
 
-- Choose one or more PDFs with Android’s file picker. BASA will only import files you select and will never scan your storage automatically.
-- Review duplicates and storage requirements before importing. Keep a private copy so moving the original won’t interrupt your reading.
-- Browse a three-column bookshelf or a list. Assign multiple categories to a book and search within a category by title, original filename, or category name.
-- Rename books and customize covers without editing the original PDFs.
+Imagine stopping halfway down page **150** and revisiting a favorite scene on page **42**. Close the bookmark preview to return to the exact spot and zoom on page 150. Choose **Continue from here** to start reading from page 42 instead.
 
-### Read at your own pace
+| In the reader | How it works |
+| --- | --- |
+| Reading progress | The most visible page counts once after three seconds. Skipping ahead, rereading and previewing bookmarks won’t inflate your progress. |
+| Page navigation | Swipe horizontally to turn pages or scroll continuously. Jump to a page number or filter the current book’s bookmarked pages. |
+| Reading comfort | Adjust brightness and warmth, switch between Original, Sepia and Dark, and save preferences for individual books. |
 
-- Resume at the saved page, scroll position, and zoom level.
-- Switch between horizontal page turns and continuous vertical scrolling.
-- Find favorite pages through each book’s **Bookmarked Pages** filter.
-- Track progress by counting each page once after it’s the most visible page for three seconds. Skipped pages and temporary bookmark previews won’t increase progress.
-- Adjust brightness, warmth, and page colors. Choose Original, Sepia, or Dark and override your defaults for individual books.
+### A library you control
 
-### Keep your data local
+- **Choose what goes in.** Select one or more PDFs, review duplicates and check storage needs. BASA won’t scan your device automatically.
+- **Keep the original intact.** Read from a private copy that stays available if you move the original. Customize display titles and covers inside BASA.
+- **Find a book your way.** Switch between a bookshelf and a list. Assign multiple categories, then search within a category by title, original filename or category name.
 
-- Open protected PDFs with a password each time. BASA will show a generic locked cover and won’t save PDF passwords.
-- Export the library, reading history, bookmarks, and preferences to a local backup with optional password protection.
-- Merge a backup into an existing library while keeping current titles and covers, combining bookmarks and categories, and restoring the latest reading position.
+### Offline by design
+
+Protected PDFs will use a locked cover and ask for the password each time you open them. BASA won’t save PDF passwords.
+
+Export books, bookmarks, reading history and preferences to a local backup with optional password protection. Restoring will merge categories and bookmarks, preserve current titles and covers, and keep the latest reading position.
 
 ## Tech stack
 
-| Area | Technology |
+| Layer | Planned technology |
 | --- | --- |
-| Platform | Android |
-| Framework and language | Flutter and Dart |
-| Architecture | Feature-first MVVM |
-| State management | Riverpod |
-| Local database | Drift with SQLite |
+| Android app | Flutter and Dart |
+| Architecture | Feature-first MVVM with Riverpod |
 | PDF rendering | pdfrx |
-| File storage | App-private storage |
+| Local data | Drift with SQLite for metadata and app-private storage for files |
 
-The table describes the approved architecture. See [pubspec.yaml](pubspec.yaml) for the dependencies currently declared in the project.
+See [pubspec.yaml](pubspec.yaml) for the dependencies currently declared in the starter project.
 
-## Run the starter project
+## Getting started
 
-Use a Flutter SDK that satisfies the Dart constraint in [pubspec.yaml](pubspec.yaml). Start an Android emulator or connect an Android device with USB debugging enabled. From the repository root, run the following commands.
+Use a Flutter SDK that satisfies the Dart constraint in [pubspec.yaml](pubspec.yaml). Start an Android emulator or connect an Android device with USB debugging enabled. Run these commands from the repository root to launch the starter project.
 
 ```sh
 flutter pub get
 flutter run
 ```
 
-## Development roadmap
+## Roadmap
 
-1. Build the app shell and design system.
-2. Validate PDF gestures, zoom, and position restoration on Android.
-3. Implement private storage, the local database, and library management.
-4. Connect the reader, bookmarks, progress tracking, and comfort controls.
-5. Add backup and recovery, onboarding, and settings.
-6. Test offline workflows, accessibility, performance, and data recovery before release.
+| Phase | Milestone |
+| --- | --- |
+| 01–02 | Build the app shell and validate PDF gestures, zoom and position restoration on Android. |
+| 03–04 | Implement private storage, PDF import, Home and Library. |
+| 05–06 | Connect the reader, bookmarks, progress tracking and comfort controls. |
+| 07–08 | Add local backups, recovery, onboarding and Settings. |
+| 09 | Test offline workflows, accessibility, performance and data recovery before release. |
+
+<p align="center"><a href="#what-is-basa">Back to overview ↑</a></p>

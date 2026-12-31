@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="534" viewBox="0 0 960 534" role="img" aria-labelledby="title">
+  <title id="title">Design concepts for Home, Library and the immersive reader</title>
+  <defs>
+    <g id="moon">
+      <rect width="78" height="110" rx="5" fill="#302747"/>
+      <circle cx="50" cy="41" r="17" fill="#F5E2AB"/>
+      <path d="M0 65L26 35 50 62 78 44V105Q78 110 73 110H5Q0 110 0 105Z" fill="#AA87AF"/>
+      <path d="M0 57L47 76 78 63V105Q78 110 73 110H5Q0 110 0 105Z" fill="#66547C"/>
+      <path d="M30 81H63M39 87H55M36 94H49" stroke="#F5E2AB"/>
+    </g>
+    <g id="flower">
+      <rect width="78" height="110" rx="5" fill="#F5E2AB"/>
+      <path d="M20 110Q50 69 40 29M34 83Q5 71 13 46Q35 54 34 83M40 67Q46 43 68 44Q66 67 40 67" stroke="#463A5D" fill="#66547C"/>
+      <circle cx="40" cy="28" r="12" fill="#AA87AF"/>
+    </g>
+    <g id="letter">
+      <rect width="78" height="110" rx="5" fill="#AA87AF"/>
+      <path d="M10 38H68V76H10Z" fill="#FFF9ED"/>
+      <path d="M10 38L39 61 68 38M10 76L32 56M68 76L46 56" fill="none" stroke="#66547C"/>
+      <circle cx="39" cy="61" r="6" fill="#463A5D"/>
+    </g>
+    <g id="rail">
+      <rect width="78" height="110" rx="5" fill="#332C4B"/>
+      <circle cx="39" cy="46" r="23" fill="#AA87AF"/>
+      <path d="M20 110L39 46 58 110M23 99H55M27 85H51M31 72H47M35 60H43" fill="none" stroke="#F5E2AB" stroke-width="2"/>
+    </g>
+    <g id="waves">
+      <rect width="78" height="110" rx="5" fill="#66547C"/>
+      <circle cx="39" cy="39" r="19" fill="#F5E2AB"/>
+      <path d="M0 61q20 -14 39 0t39 0M0 73q20 -14 39 0t39 0M0 85q20 -14 39 0t39 0" fill="none" stroke="#FFF9ED" stroke-width="2"/>
+    </g>
+  </defs>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#FFF9ED">
+    <rect width="304" height="534" rx="22" fill="#463A5D"/>
+    <text x="20" y="44" font-family="Georgia,serif" font-size="29" letter-spacing="4" fill="#F5E2AB">BASA</text>
+    <text x="203" y="41">+ Add PDF</text>
+    <rect x="15" y="70" width="274" height="152" rx="16" fill="#66547C"/>
+    <use href="#moon" x="28" y="91"/>
+    <text x="120" y="101" font-size="12" fill="#F5E2AB">CONTINUE READING</text>
+    <text x="120" y="130" font-family="Georgia,serif" font-size="23">Moon Harbor</text>
+    <text x="120" y="153" font-size="13">Page 150 of 300 · 48%</text>
+    <rect x="120" y="169" width="143" height="34" rx="17" fill="#F5E2AB"/>
+    <text x="191" y="191" text-anchor="middle" fill="#463A5D">Resume reading</text>
+    <text x="20" y="260" font-family="Georgia,serif" font-size="23">Recently added</text>
+    <g transform="translate(21 277)"><use href="#flower" transform="scale(.46)"/><text x="50" y="21" font-family="Georgia,serif" font-size="18">Wildflowers</text><text x="50" y="42" fill="#F5E2AB">12% read</text></g>
+    <g transform="translate(21 341)"><use href="#letter" transform="scale(.46)"/><text x="50" y="21" font-family="Georgia,serif" font-size="18">Letters</text><text x="50" y="42" fill="#F5E2AB">New</text></g>
+    <g transform="translate(21 405)"><use href="#rail" transform="scale(.46)"/><text x="50" y="21" font-family="Georgia,serif" font-size="18">Last Train</text><text x="50" y="42" fill="#F5E2AB">73% read</text></g>
+    <g transform="translate(328)">
+      <rect width="304" height="534" rx="22" fill="#463A5D"/>
+      <text x="20" y="44" font-family="Georgia,serif" font-size="29">Library</text>
+      <circle cx="236" cy="33" r="8" fill="none" stroke="#F5E2AB" stroke-width="2"/>
+      <path d="M242 39l7 7M265 34h18M274 25v18" stroke="#F5E2AB" stroke-width="2"/>
+      <rect x="17" y="65" width="49" height="30" rx="15" fill="#F5E2AB"/>
+      <text x="33" y="85" fill="#463A5D">All</text><text x="82" y="85">Novels</text><text x="155" y="85">Notes</text><text x="221" y="85">Letters</text>
+      <g transform="translate(19 120)"><use href="#moon"/><text y="131" font-family="Georgia,serif" font-size="13">Moon Harbor</text><text y="151" fill="#F5E2AB" font-size="12">48%</text></g>
+      <g transform="translate(113 120)"><use href="#flower"/><text y="131" font-family="Georgia,serif" font-size="13">Wildflowers</text><text y="151" fill="#F5E2AB" font-size="12">12%</text></g>
+      <g transform="translate(207 120)"><use href="#letter"/><text y="131" font-family="Georgia,serif" font-size="13">Letters</text><text y="151" fill="#F5E2AB" font-size="12">New</text></g>
+      <g transform="translate(19 299)"><use href="#rail"/><text y="131" font-family="Georgia,serif" font-size="13">Last Train</text><text y="151" fill="#F5E2AB" font-size="12">73%</text></g>
+      <g transform="translate(113 299)"><use href="#waves"/><text y="131" font-family="Georgia,serif" font-size="13">Tidal Notes</text><text y="151" fill="#F5E2AB" font-size="12">New</text></g>
+      <g transform="translate(207 299)"><use href="#flower"/><text y="131" font-family="Georgia,serif" font-size="13">The Orchard</text><text y="151" fill="#F5E2AB" font-size="12">26%</text></g>
+    </g>
+    <g transform="translate(0 475)"><rect x="15" y="3" width="80" height="34" rx="17" fill="#F5E2AB"/><text x="36" y="25" fill="#463A5D">Home</text><text x="126" y="25" fill="#FFF9ED">Library</text><text x="219" y="25">Settings</text></g>
+    <g transform="translate(328 475)"><rect x="107" y="3" width="80" height="34" rx="17" fill="#F5E2AB"/><text x="36" y="25" fill="#FFF9ED">Home</text><text x="126" y="25" fill="#463A5D">Library</text><text x="219" y="25">Settings</text></g>
+    <g transform="translate(656)">
+      <rect width="304" height="534" rx="22" fill="#463A5D"/>
+      <rect x="3" y="3" width="298" height="485" rx="19" fill="#FFF9ED"/>
+      <text x="152" y="61" text-anchor="middle" fill="#66547C" letter-spacing="3" font-size="12">MOON HARBOR</text>
+      <g fill="#463A5D" font-family="Georgia,serif">
+        <text x="152" y="111" text-anchor="middle" font-size="28">The Last Ferry</text>
+        <path d="M122 137H182" stroke="#AA87AF"/>
+        <text font-size="17">
+          <tspan x="28" y="179">By the time Mara reached the</tspan>
+          <tspan x="28" y="204">pier, the last ferry had pulled</tspan>
+          <tspan x="28" y="229">away. She could still hear the</tspan>
+          <tspan x="28" y="254">loose chain knocking against</tspan>
+          <tspan x="28" y="279">the gate.</tspan>
+          <tspan x="28" y="322">Across the water, the lighthouse</tspan>
+          <tspan x="28" y="347">blinked twice. Then it went dark.</tspan>
+          <tspan x="28" y="390">She took the ticket from her</tspan>
+          <tspan x="28" y="415">coat pocket and read the</tspan>
+          <tspan x="28" y="440">message again.</tspan>
+        </text>
+      </g>
+      <text x="20" y="516" fill="#F5E2AB">150 / 300</text><text x="220" y="516" fill="#F5E2AB">48% read</text>
+    </g>
+  </g>
+</svg>
