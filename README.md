@@ -20,7 +20,7 @@ BASA is a Flutter project for readers who keep novels, letters, and notes as PDF
 
 <p align="center"><sub>Home · Library · Reader &nbsp; — &nbsp; Design previews with sample books</sub></p>
 
-## Planned features
+## App Features
 
 ### A bookmark that keeps your place
 
@@ -53,25 +53,4 @@ Export books, bookmarks, reading history and preferences to a local backup with 
 | PDF rendering | pdfrx |
 | Local data | Drift with SQLite for metadata and app-private storage for files |
 
-See [pubspec.yaml](pubspec.yaml) for the dependencies currently declared in the starter project.
 
-## Getting started
-
-Use a Flutter SDK that satisfies the Dart constraint in [pubspec.yaml](pubspec.yaml). Start an Android emulator or connect an Android device with USB debugging enabled. Run these commands from the repository root to launch the starter project.
-
-```sh
-flutter pub get
-flutter run
-```
-
-## Roadmap
-
-| Phase | Milestone |
-| --- | --- |
-| 01–02 | Build the app shell and validate PDF gestures, zoom and position restoration on Android. |
-| 03–04 | Implement private storage, PDF import, Home and Library. |
-| 05–06 | Connect the reader, bookmarks, progress tracking and comfort controls. |
-| 07–08 | Add local backups, recovery, onboarding and Settings. |
-| 09 | Test offline workflows, accessibility, performance and data recovery before release. |
-
-<p align="center"><a href="#what-is-basa">Back to overview ↑</a></p>
