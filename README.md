@@ -5,16 +5,14 @@
 <p align="center">
   <a href="#what-is-basa">Overview</a> ·
   <a href="#planned-features">Features</a> ·
-  <a href="#tech-stack">Tech stack</a> ·
-  <a href="#getting-started">Getting started</a> ·
-  <a href="#roadmap">Roadmap</a>
+  <a href="#tech-stack">Tech stack</a>
 </p>
 
 ## What is BASA?
 
 BASA is a Flutter project for readers who keep novels, letters, and notes as PDFs on their Android phones. The goal is simple. Pick up exactly where you stopped, revisit favorite pages, and organize your library without rearranging folders.
 
-> **Project status** — Planning and UI design are complete. The current build runs the Flutter counter demo. The screens below show the approved design for the first release.
+> **Phase 1** — The app shell includes Home, Library and Settings, with deep purple and light cream themes. Theme changes last for the current session. The screens below show the planned reading experience. PDF import and reading are still ahead.
 
 ![BASA design concepts showing Continue Reading on Home, a three-column Library and the full-screen PDF reader](docs/images/basa-preview.svg)
 
